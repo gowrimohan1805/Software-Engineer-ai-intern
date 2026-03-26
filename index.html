@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livo AI | RAG Evaluation Pipeline</title>
+    <meta name="description" content="A comprehensive Retrieval-Augmented Generation evaluation dataset extracted from deep learning transcripts.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="ambient-glow"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <main class="container">
+        <header class="hero">
+            <div class="tag">Internship Portfolio</div>
+            <h1 class="gradient-text">RAG Evaluation Dataset</h1>
+            <p class="subtitle">Deep Learning & Neural Networks diagnostic dataset systematically extracted from high-quality educational transcripts. Built for the Livo AI engineering challenge.</p>
+        </header>
+
+        <section class="methodology-card fade-in">
+            <h2>System Methodology</h2>
+            <div class="methodology-grid">
+                <div class="method-item">
+                    <div class="icon">🎯</div>
+                    <h3>Purpose</h3>
+                    <p>Provide a comprehensive, high-quality diagnostic tool to evaluate the retrieval and generation capabilities of RAG pipelines, synthesizing complex math and multi-language abstractions.</p>
+                </div>
+                <div class="method-item">
+                    <div class="icon">📚</div>
+                    <h3>Corpus</h3>
+                    <p>Constructed using exact transcripts from four globally recognized YouTube sources, including 3Blue1Brown, CampusX, and CodeWithHarry.</p>
+                </div>
+                <div class="method-item">
+                    <div class="icon">⚙️</div>
+                    <h3>Extraction</h3>
+                    <p>Automated API scraping targeting specific timecodes bounding core concepts to cleanly evaluate reasoning without hallucination.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="qa-section">
+            <h2 class="section-title fade-in">Diagnostic QA Pairs</h2>
+            <div class="qa-container">
+                <!-- QA Pair 1 -->
+                <div class="qa-card fade-in">
+                    <div class="card-header">
+                        <span class="bagde">Single-hop Retrieval</span>
+                        <h3>Q1: Foundational Weight & Bias Abstraction</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="question">
+                            <strong>Question:</strong> In the context of predicting handwritten digits, how does 3Blue1Brown mathematically and conceptually define the purpose of "weights" and "biases" [04:12 - 06:30] in the final layer of a neural network?
+                        </div>
+                        <div class="answer">
+                            <strong>Ground Truth:</strong> Weights correspond to the strength of connections between previous layer activations and the current neuron, acting as a pixel-pattern match. Biases act as a threshold scalar (-b), determining exactly how high the weighted sum must reach before the neuron meaningfully activates.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- QA Pair 2 -->
+                <div class="qa-card fade-in">
+                    <div class="card-header">
+                        <span class="bagde badge-purple">Complex Reasoning</span>
+                        <h3>Q2: Advanced Attention Mechanisms</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="question">
+                            <strong>Question:</strong> According to the 3Blue1Brown Transformer explanation [11:45 - 14:15], specifically what mathematical operations govern the interaction between the Query (Q), Key (K), and Value (V) matrices during self-attention?
+                        </div>
+                        <div class="answer">
+                            <strong>Ground Truth:</strong> The Query matrix and Key matrix undergo a dot product to compute raw attention scores. These scores are strictly normalized using a Softmax operation to generate a probability distribution of weights, which are then multiplied by the Value matrix.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- QA Pair 3 -->
+                <div class="qa-card fade-in">
+                    <div class="card-header">
+                        <span class="bagde badge-blue">Deep Conceptual</span>
+                        <h3>Q3: Backpropagation & Chain Rule Focus</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="question">
+                            <strong>Question:</strong> How does the CampusX deep learning playlist explain the fundamental mathematical engine behind Backpropagation during the weight update phase?
+                        </div>
+                        <div class="answer">
+                            <strong>Ground Truth:</strong> CampusX explains Backpropagation fundamentally as an application of the Calculus Chain Rule. The gradient of the Loss function is calculated with respect to each weight by working backward from the output layer to the input layer.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- QA Pair 4 -->
+                <div class="qa-card fade-in">
+                    <div class="card-header">
+                        <span class="bagde badge-orange">Constrained Extractive</span>
+                        <h3>Q4: Practical Framework Implementations</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="question">
+                            <strong>Question:</strong> Based *strictly* on the CodeWithHarry Deep Learning introductory tutorial, which deep learning library APIs are prioritized for beginners, and what abstractive advantage do they provide?
+                        </div>
+                        <div class="answer">
+                            <strong>Ground Truth:</strong> TensorFlow and Keras are the primary libraries heavily emphasized. Their core advantage is providing user-friendly, high-level abstractions that hide the complex, underlying calculus and matrix multiplication backbones.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- QA Pair 5 -->
+                <div class="qa-card fade-in">
+                    <div class="card-header">
+                        <span class="bagde badge-green">Multi-Document Synthesis</span>
+                        <h3>Q5: Comparative Logical Frameworks</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="question">
+                            <strong>Question:</strong> Compare how the CampusX tutorial and the 3Blue1Brown "What is a neural network" video structurally justify the necessity of an "activation function".
+                        </div>
+                        <div class="answer">
+                            <strong>Ground Truth:</strong> 3Blue1Brown approaches the activation function through a visual and biological intuition, using the Sigmoid function to bound the weighted sum. By contrast, CampusX uses a functional classification framework, explaining it mathematically as the essential non-linear "decision-maker" required to solve complex classification problems.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <p>Designed and Extracted by Tharun S S</p>
+                <div class="links">
+                    <a href="RAG_Evaluation_Set.txt" download>Download Dataset</a>
+                    <a href="#">GitHub Repo</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
